@@ -1,16 +1,52 @@
-# React + Vite
+# ⏱️ React Stopwatch
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and responsive stopwatch application built using **React**.  
+This project focuses on accurate time tracking and demonstrates practical usage of modern React hooks.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Overview
 
-## React Compiler
+The React Stopwatch allows users to start, stop, and reset a timer with millisecond precision.  
+It is built to practice **state management**, **side effects**, and **persistent values** in React.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- ▶️ Start the stopwatch  
+- ⏸️ Stop / Pause the timer  
+- 🔁 Reset the stopwatch  
+- ⏱️ Displays hours, minutes, seconds, and milliseconds  
+- 🧠 Accurate time calculation using `Date.now()`
+
+---
+
+## 🛠️ Tech Stack
+
+- **React**
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
+- **Vite** (for fast development)
+
+---
+
+## 📚 Concepts Learned
+
+- `useState` for managing UI state
+- `useEffect` for handling side effects like intervals
+- `useRef` for storing mutable values without re-rendering
+- Proper cleanup of intervals to prevent memory leaks
+- Formatting time from milliseconds to a readable format
+
+---
+
+## ▶️ How to Run Locally
+
+Follow these steps to run the project on your system:
+
+```bash
+npm install
+npm run dev
